@@ -1,0 +1,37 @@
+[
+  {
+    "id": "azure",
+    "url": "index.html",
+    "title": "Azure Fundamentals",
+    "code": "AZ-900",
+    "engine": "rotation"
+  },
+  {
+    "id": "hardware",
+    "url": "practice/hardware.html",
+    "title": "A+ Core 1",
+    "code": "220-1201",
+    "engine": "rotation"
+  },
+  {
+    "id": "software",
+    "url": "practice/software.html",
+    "title": "A+ Core 2",
+    "code": "220-1202",
+    "engine": "software"
+  },
+  {
+    "id": "network",
+    "url": "practice/network.html",
+    "title": "Network+",
+    "code": "N10-009",
+    "engine": "rotation"
+  },
+  {
+    "id": "security",
+    "url": "practice/security.html",
+    "title": "Security+",
+    "code": "SY0-801",
+    "engine": "rotation"
+  }
+]

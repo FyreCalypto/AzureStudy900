@@ -1,0 +1,6 @@
+node_modules/
+.private/
+.clasp.json
+.clasprc.json
+*.map
+
