@@ -51,7 +51,7 @@ const Platform = (() => {
   function bind(attempt,save){active=attempt?{attempt,save}:null}
   window.addEventListener('keydown',event=>{
     const a=active?.attempt;
-    if(!a?.record?.authorized||!a.record.ticket||a.finished||a.submitted||!event.ctrlKey||!event.shiftKey||event.altKey||event.metaKey||event.code!=='KeyC')return;
+    if(!a?.record?.authorized||!a.record.ticket||a.finished||a.submitted||!event.ctrlKey||!event.shiftKey||event.altKey||event.metaKey||event.code!=='KeyY')return;
     event.preventDefault();if(event.repeat)return;
     a.record.generate=true;active.save();
     document.querySelector('.dev-light')?.remove();const light=document.createElement('i');light.className='dev-light';light.setAttribute('aria-hidden','true');document.body.append(light);setTimeout(()=>light.remove(),1000);

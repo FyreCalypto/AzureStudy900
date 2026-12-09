@@ -21,11 +21,12 @@ const server=http.createServer((req,res)=>{if(req.url==='/assets/config.js'){res
    assert.equal(await page.locator('.identity .error').textContent(),'');
    assert.equal(await page.evaluate(()=>s.active.record.authorized),dev);
    if(dev){
-    await page.keyboard.press('Control+Shift+C');assert.equal(await page.locator('.dev-light').count(),1);
+    await page.keyboard.press('Control+Shift+C');assert.equal(await page.locator('.dev-light').count(),0);
+    await page.keyboard.press('Control+Shift+Y');assert.equal(await page.locator('.dev-light').count(),1);
     await page.waitForSelector('.dev-light',{state:'detached',timeout:2500});
     await page.evaluate(()=>submitExam(true));await page.locator('.assessment-result').waitFor();
    }else{
-    await page.keyboard.press('Control+Shift+C');assert.equal(await page.locator('.dev-light').count(),0);
+    await page.keyboard.press('Control+Shift+Y');assert.equal(await page.locator('.dev-light').count(),0);
     const input=await pages[0].evaluate(()=>({ids:s.active.ids,answers:s.active.answers}));assert.deepEqual(await page.evaluate(()=>s.active.ids),input.ids);
     await page.evaluate(v=>{s.active.answers=v;save()},input.answers);
     let interrupted=false;
